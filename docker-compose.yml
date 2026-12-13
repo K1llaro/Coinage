@@ -1,0 +1,14 @@
+services:
+  centuro:
+    build: .
+    container_name: centuro
+    ports:
+      - "3000:3000"
+    environment:
+      CENTURO_DATA_DIR: /app/data
+    volumes:
+      - centuro-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  centuro-data:

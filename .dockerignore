@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.github
+data
+.env*
+!.env.example
+*.log
+.DS_Store
+README.md
+freebuff-sites-build
+.open-next
+.wrangler
